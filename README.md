@@ -14,4 +14,8 @@ Computational mathematics • Agent-based modeling • Scientific computing • 
 
 **Tools:** Python, NumPy, SciPy, Matplotlib, Jupyter, C/C++, and MPI.
 
+## Contact
+
+- MTSU email: adb3s@mtmail.mtsu.edu
+
 <!-- This repository's README is displayed on the GitHub profile. -->
